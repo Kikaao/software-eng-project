@@ -44,6 +44,8 @@ The [coursework brief](<Class Material and Coursework/Coursework CSS3400 UG 2026
 
 ## Working on the report
 
+Read the [team guide](TEAM_GUIDE.md) first: it has the decisions, the owners and the roadmap.
+
 1. Run `git pull` before you start.
 2. Tell the group which section you are editing. Git cannot merge Word files, so two people should not change the same one at once.
 3. Commit and push when you finish.
