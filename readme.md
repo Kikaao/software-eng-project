@@ -11,13 +11,13 @@ Jackson's Timber Products (JTP) is a family timber firm that still runs most of 
 | | COCOMO estimate | Project plan |
 |---|---|---|
 | Effort | 29.4 person-months | 29.5 person-months |
-| Duration | 9.0 months | 180 working days (1 Mar to 5 Nov 2027) |
+| Duration | 9.0 months | 180 working days (1 Mar to 12 Nov 2027) |
 | Average staff | 3.3 | 3.1 |
-| Cost | £117,500 | £118,200 |
+| Cost | £176,300 | £177,200 |
 
 - **Size:** 205 function points, about 10.87 KLOC of Java
 - **Process:** incremental model, with a prototype at the start
-- **Cost basis:** £4,000 per person-month, which is our own assumption
+- **Cost basis:** £6,000 per person-month: median programmer pay (ONS, 2026) plus 20% overheads, which is our own assumption
 
 ## Report
 
@@ -28,11 +28,11 @@ Jackson's Timber Products (JTP) is a family timber firm that still runs most of 
 | 2. Cost estimation: COCOMO | [2b_COCOMO.docx](Report/2b_COCOMO.docx) |
 | 3. Software development process | [3_Process.docx](Report/3_Process.docx) |
 | 4. Project planning | [4_Plan.docx](Report/4_Plan.docx) |
-| Project plan file | [JTP_plan.xml](Report/JTP_plan.xml) |
+| Project plan file | [JTP_plan.pod](Report/JTP_plan.pod) |
 
 The figures used in the report are PNG files in the same folder.
 
-To see the plan, open `JTP_plan.xml` in [ProjectLibre](https://www.projectlibre.com/).
+To see the plan, open `JTP_plan.pod` in [ProjectLibre](https://www.projectlibre.com/).
 
 ## Project timeline
 
